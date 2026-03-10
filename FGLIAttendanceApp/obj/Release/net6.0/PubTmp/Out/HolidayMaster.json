@@ -1,0 +1,753 @@
+{
+  "HolidayMaster": [
+    {
+      "HolidayCode": "HLC001",
+      "Alternate Code": "HOL017",
+      "HolidayName": "New Year Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC002",
+      "Alternate Code": "HOL001",
+      "HolidayName": "Makar Sankranti \/ Pongal",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC003",
+      "Alternate Code": "HLC003",
+      "HolidayName": "Republic Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC004",
+      "Alternate Code": "HOL031",
+      "HolidayName": "Mahashivratri",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC005",
+      "Alternate Code": "HOL014",
+      "HolidayName": "Holi \/ Rangpanchami",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC006",
+      "Alternate Code": "HOL037",
+      "HolidayName": "Good Friday",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC007",
+      "Alternate Code": "HLC007",
+      "HolidayName": "Ugadi \/ Gudhi Padwa",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC008",
+      "Alternate Code": "HLC008",
+      "HolidayName": "Dr. Ambedkar Jayanti \/ Mesadi \/ Vaisakhadi",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC009",
+      "Alternate Code": "HLC009",
+      "HolidayName": "Ramnavami",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC010",
+      "Alternate Code": "HOL020",
+      "HolidayName": "Maharashtra \/ Labour Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC011",
+      "Alternate Code": "HOL021",
+      "HolidayName": "Ramzan Id \/ Id-ul-Fitr",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC012",
+      "Alternate Code": "HLC012",
+      "HolidayName": "Rath Yatra",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC013",
+      "Alternate Code": "HOL045",
+      "HolidayName": "Bakri Id \/ Eid al-Adha",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC014",
+      "Alternate Code": "HLC014",
+      "HolidayName": "Muharram \/ Ashura",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC015",
+      "Alternate Code": "HOL015",
+      "HolidayName": "Janmashtami",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC016",
+      "Alternate Code": "HLC016",
+      "HolidayName": "Ganesh Chaturthi \/ Vinayaka Chaturthi",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC017",
+      "Alternate Code": "HOL022",
+      "HolidayName": "Mahatma Gandhi Jayanti",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC018",
+      "Alternate Code": "HLC018",
+      "HolidayName": "Durgashtami \/ Maha Ashtami",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC019",
+      "Alternate Code": "HLC019",
+      "HolidayName": "Maha Navami \/ Dussehra",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC020",
+      "Alternate Code": "HLC020",
+      "HolidayName": "Dussehra \/ Vijayadasami",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC021",
+      "Alternate Code": "HLC021",
+      "HolidayName": "Diwali (Dhan Trayodashi)",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC022",
+      "Alternate Code": "HOL065",
+      "HolidayName": "Diwali (Balipratipada)",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC023",
+      "Alternate Code": "HLC023",
+      "HolidayName": "Chhath Puja (Kharna)",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC024",
+      "Alternate Code": "HLC024",
+      "HolidayName": "Chhath Puja (Parva)",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC025",
+      "Alternate Code": "HOL016",
+      "HolidayName": "Guru Nanak Jayanti",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC026",
+      "Alternate Code": "HLC026",
+      "HolidayName": "Nagaland Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC027",
+      "Alternate Code": "HOL025",
+      "HolidayName": "Christmas",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC028",
+      "Alternate Code": "HOL073",
+      "HolidayName": "Karnataka \/ AP Formation Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC029",
+      "Alternate Code": "HLC029",
+      "HolidayName": "Independence Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "NWD",
+      "Alternate Code": "NWD",
+      "HolidayName": "Week Off",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC030",
+      "Alternate Code": "HOL032",
+      "HolidayName": "Holika Dahan \/ Dolyatra",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC031",
+      "Alternate Code": "HOL028",
+      "HolidayName": "Basant Panchami",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC032",
+      "Alternate Code": "HOL036",
+      "HolidayName": "Mahavir Jayanti",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC033",
+      "Alternate Code": "HOL040",
+      "HolidayName": "Buddha Purnima",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC034",
+      "Alternate Code": "HOL046",
+      "HolidayName": "Raksha Bandhan",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC035",
+      "Alternate Code": "HOL054",
+      "HolidayName": "Maha Saptami",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC036",
+      "Alternate Code": "HOL061",
+      "HolidayName": "Karaka Chaturthi (Karva Chouth)",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC037",
+      "Alternate Code": "HOL063",
+      "HolidayName": "Diwali (Narka Chaturdashi)",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC038",
+      "Alternate Code": "HOL008",
+      "HolidayName": "Thiruvonam",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC039",
+      "Alternate Code": "HOL074",
+      "HolidayName": "Telangana Formation Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC040",
+      "Alternate Code": "HOL081",
+      "HolidayName": "Tamil New Year",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC041",
+      "Alternate Code": "HOL059",
+      "HolidayName": "Id-E-Milad",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC042",
+      "Alternate Code": "HOL042",
+      "HolidayName": "Jamat-Ul-Vida",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC043",
+      "Alternate Code": "HOL049",
+      "HolidayName": "Parsi New Year",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC044",
+      "Alternate Code": "HOL051",
+      "HolidayName": "First Onam \/ Muharram",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC045",
+      "Alternate Code": "HOL041",
+      "HolidayName": "Guru Rabindranath's Birth Anniversary",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC046",
+      "Alternate Code": "HOL029",
+      "HolidayName": "Guru Ravidas's Birth Anniversary",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC047",
+      "Alternate Code": "HOL030",
+      "HolidayName": "Chhatrapati Shivaji Maharaj Birth Anniversary",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC048",
+      "Alternate Code": "HOL053",
+      "HolidayName": "Sreenarayana Guru Jayanthi",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC049",
+      "Alternate Code": "HOL060",
+      "HolidayName": "Maharishi Valmiki's Birth Anniversary",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC050",
+      "Alternate Code": "HOL068",
+      "HolidayName": "Guru Teg Bahadur's Martyrdom Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC051",
+      "Alternate Code": "HOL070",
+      "HolidayName": "Feast of St. Francis Xavier",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC052",
+      "Alternate Code": "HOL071",
+      "HolidayName": "Goa Liberation Day",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC053",
+      "Alternate Code": "HOL072",
+      "HolidayName": "Christmas Eve",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC058",
+      "Alternate Code": "HLC058",
+      "HolidayName": "Diwali",
+      "Country": "IND",
+      "Status": "A"
+    },
+    {
+      "HolidayCode": "HLC900",
+      "Alternate Code": "HOL080",
+      "HolidayName": "General Election",
+      "Country": "IND",
+      "Status": "A"
+    }
+  ],
+"StateMaster":[
+ {
+  "StateCode": "AP",
+  "State": "Andhra Pradesh"
+ },
+ {
+  "StateCode": "AS",
+  "State": "Assam"
+ },
+ {
+  "StateCode": "BR",
+  "State": "Bihar"
+ },
+ {
+  "StateCode": "CH",
+  "State": "Chandigarh"
+ },
+ {
+  "StateCode": "CT",
+  "State": "Chhattisgarh"
+ },
+ {
+  "StateCode": "DE",
+  "State": "Delhi"
+ },
+ {
+  "StateCode": "GA",
+  "State": "Goa"
+ },
+ {
+  "StateCode": "GJ",
+  "State": "Gujarat"
+ },
+ {
+  "StateCode": "HR",
+  "State": "Haryana"
+ },
+ {
+  "StateCode": "HP",
+  "State": "Himachal Pradesh"
+ },
+ {
+  "StateCode": "JK",
+  "State": "Jammu & Kashmir"
+ },
+ {
+  "StateCode": "JH",
+  "State": "Jharkhand"
+ },
+ {
+  "StateCode": "KA",
+  "State": "Karnataka"
+ },
+ {
+  "StateCode": "KL",
+  "State": "Kerala"
+ },
+ {
+  "StateCode": "MP",
+  "State": "Madhya Pradesh"
+ },
+ {
+  "StateCode": "MAH",
+  "State": "Maharashtra"
+ },
+ {
+  "StateCode": "MH",
+  "State": "Maharashtra"
+ },
+ {
+  "StateCode": "NL",
+  "State": "Nagaland"
+ },
+ {
+  "StateCode": "OR",
+  "State": "Odisha"
+ },
+ {
+  "StateCode": "PB",
+  "State": "Punjab"
+ },
+ {
+  "StateCode": "RJ",
+  "State": "Rajasthan"
+ },
+ {
+  "StateCode": "TN",
+  "State": "Tamil Nadu"
+ },
+ {
+  "StateCode": "TS",
+  "State": "Telangana"
+ },
+ {
+  "StateCode": "TR",
+  "State": "Tripura"
+ },
+ {
+  "StateCode": "UP",
+  "State": "Uttar Pradesh"
+ },
+ {
+  "StateCode": "UT",
+  "State": "Uttarakhand"
+ },
+ {
+  "StateCode": "WB",
+  "State": "West Bengal"
+ },
+ {
+  "StateCode": "WB",
+  "State": "West Bengal"
+ }
+],
+"HolidayCalendarMaster":[
+ {
+  "HolidayCalendarCode": "LFAP",
+  "HolidayCalendar": "Andhra Pradesh"
+ },
+ {
+  "HolidayCalendarCode": "LFAM",
+  "HolidayCalendar": "Assam"
+ },
+ {
+  "HolidayCalendarCode": "LFBHR",
+  "HolidayCalendar": "Bihar"
+ },
+ {
+  "HolidayCalendarCode": "LFCHGR",
+  "HolidayCalendar": "Chandigarh"
+ },
+ {
+  "HolidayCalendarCode": "LFCHTTSGRH",
+  "HolidayCalendar": "Chhattisgarh"
+ },
+ {
+  "HolidayCalendarCode": "LFDLH",
+  "HolidayCalendar": "Delhi"
+ },
+ {
+  "HolidayCalendarCode": "LFGA",
+  "HolidayCalendar": "Goa"
+ },
+ {
+  "HolidayCalendarCode": "LFGJT",
+  "HolidayCalendar": "Gujarat"
+ },
+ {
+  "HolidayCalendarCode": "LFHYN",
+  "HolidayCalendar": "Haryana"
+ },
+ {
+  "HolidayCalendarCode": "LFHMP",
+  "HolidayCalendar": "Himachal Pradesh"
+ },
+ {
+  "HolidayCalendarCode": "LFJK",
+  "HolidayCalendar": "Jammu & Kashmir"
+ },
+ {
+  "HolidayCalendarCode": "LFJKHND",
+  "HolidayCalendar": "Jharkhand"
+ },
+ {
+  "HolidayCalendarCode": "LFKA",
+  "HolidayCalendar": "Karnataka"
+ },
+ {
+  "HolidayCalendarCode": "LFKL",
+  "HolidayCalendar": "Kerala"
+ },
+ {
+  "HolidayCalendarCode": "LFMP",
+  "HolidayCalendar": "Madhya Pradesh"
+ },
+ {
+  "HolidayCalendarCode": "LFMHT",
+  "HolidayCalendar": "Maharashtra"
+ },
+ {
+  "HolidayCalendarCode": "LFNAGA",
+  "HolidayCalendar": "Nagaland"
+ },
+ {
+  "HolidayCalendarCode": "LFODS",
+  "HolidayCalendar": "Odisha"
+ },
+ {
+  "HolidayCalendarCode": "LFPJB",
+  "HolidayCalendar": "Punjab"
+ },
+ {
+  "HolidayCalendarCode": "LFRJT",
+  "HolidayCalendar": "Rajasthan"
+ },
+ {
+  "HolidayCalendarCode": "LFTN",
+  "HolidayCalendar": "Tamil Nadu"
+ },
+ {
+  "HolidayCalendarCode": "LFTGNA",
+  "HolidayCalendar": "Telangana"
+ },
+ {
+  "HolidayCalendarCode": "LFTRPR",
+  "HolidayCalendar": "Tripura"
+ },
+ {
+  "HolidayCalendarCode": "LFUP",
+  "HolidayCalendar": "Uttar Pradesh"
+ },
+ {
+  "HolidayCalendarCode": "LFUTKND",
+  "HolidayCalendar": "Uttarakhand"
+ },
+ {
+  "HolidayCalendarCode": "LFWB",
+  "HolidayCalendar": "West Bengal"
+ }
+],
+"State_HolidayCalendarMapping":[
+ {
+  "StateCode": "AP",
+  "State": "Andhra Pradesh",
+  "HolidayCalendarCode": "LFAP"
+ },
+ {
+  "StateCode": "AS",
+  "State": "Assam",
+  "HolidayCalendarCode": "LFAM"
+ },
+ {
+  "StateCode": "BR",
+  "State": "Bihar",
+  "HolidayCalendarCode": "LFBHR"
+ },
+ {
+  "StateCode": "CH",
+  "State": "Chandigarh",
+  "HolidayCalendarCode": "LFCHGR"
+ },
+ {
+  "StateCode": "CT",
+  "State": "Chhattisgarh",
+  "HolidayCalendarCode": "LFCHTTSGRH"
+ },
+ {
+  "StateCode": "DE",
+  "State": "Delhi",
+  "HolidayCalendarCode": "LFDLH"
+ },
+ {
+  "StateCode": "GA",
+  "State": "Goa",
+  "HolidayCalendarCode": "LFGA"
+ },
+ {
+  "StateCode": "GJ",
+  "State": "Gujarat",
+  "HolidayCalendarCode": "LFGJT"
+ },
+ {
+  "StateCode": "HR",
+  "State": "Haryana",
+  "HolidayCalendarCode": "LFHYN"
+ },
+ {
+  "StateCode": "HP",
+  "State": "Himachal Pradesh",
+  "HolidayCalendarCode": "LFHMP"
+ },
+ {
+  "StateCode": "JK",
+  "State": "Jammu & Kashmir",
+  "HolidayCalendarCode": "LFJK"
+ },
+ {
+  "StateCode": "JH",
+  "State": "Jharkhand",
+  "HolidayCalendarCode": "LFJKHND"
+ },
+ {
+  "StateCode": "KA",
+  "State": "Karnataka",
+  "HolidayCalendarCode": "LFKA"
+ },
+ {
+  "StateCode": "KL",
+  "State": "Kerala",
+  "HolidayCalendarCode": "LFKL"
+ },
+ {
+  "StateCode": "MP",
+  "State": "Madhya Pradesh",
+  "HolidayCalendarCode": "LFMP"
+ },
+ {
+  "StateCode": "MAH",
+  "State": "Maharashtra",
+  "HolidayCalendarCode": "LFMHT"
+ },
+ {
+  "StateCode": "MH",
+  "State": "Maharashtra",
+  "HolidayCalendarCode": "LFMHT"
+ },
+ {
+  "StateCode": "NL",
+  "State": "Nagaland",
+  "HolidayCalendarCode": "LFNAGA"
+ },
+ {
+  "StateCode": "OR",
+  "State": "Odisha",
+  "HolidayCalendarCode": "LFODS"
+ },
+ {
+  "StateCode": "PB",
+  "State": "Punjab",
+  "HolidayCalendarCode": "LFPJB"
+ },
+ {
+  "StateCode": "RJ",
+  "State": "Rajasthan",
+  "HolidayCalendarCode": "LFRJT"
+ },
+ {
+  "StateCode": "TN",
+  "State": "Tamil Nadu",
+  "HolidayCalendarCode": "LFTN"
+ },
+ {
+  "StateCode": "TS",
+  "State": "Telangana",
+  "HolidayCalendarCode": "LFTGNA"
+ },
+ {
+  "StateCode": "TR",
+  "State": "Tripura",
+  "HolidayCalendarCode": "LFTRPR"
+ },
+ {
+  "StateCode": "UP",
+  "State": "Uttar Pradesh",
+  "HolidayCalendarCode": "LFUP"
+ },
+ {
+  "StateCode": "UT",
+  "State": "Uttarakhand",
+  "HolidayCalendarCode": "LFUTKND"
+ },
+ {
+  "StateCode": "WB",
+  "State": "West Bengal",
+  "HolidayCalendarCode": "LFWB"
+ }
+]
+}

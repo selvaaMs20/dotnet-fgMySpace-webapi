@@ -1,0 +1,1439 @@
+[
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "isAccessingValidData",
+    "RelativePath": "api",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "mobileNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Boolean",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "getMobileNumberFromHeader",
+    "RelativePath": "api",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "getUserIdFromHeader",
+    "RelativePath": "api",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "AppErrorLog",
+    "RelativePath": "api/AppErrorLog",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "appLog",
+        "Type": "FGLIAttendanceApp.Models.MobileErrorLog",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "ApplyLeave",
+    "RelativePath": "api/ApplyLeave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "LeaveInRequest",
+        "Type": "FGLIAttendanceApp.Models.LeaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "ApplyRegularization",
+    "RelativePath": "api/ApplyRegularization",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "FGLIAttendanceApp.Models.RegularizationReq",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "ApproveAttendance",
+    "RelativePath": "api/ApproveOrRejectAttendance",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "approveCheckInRequest",
+        "Type": "FGLIAttendanceApp.Models.ApproveCheckInRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "ApproveMobileAttendance",
+    "RelativePath": "api/ApproveOrRejectMobileAttendance",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "approveCheckInRequest",
+        "Type": "FGLIAttendanceApp.Models.ApproveCheckInRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "ArchiveFgliUsers",
+    "RelativePath": "api/ArchiveFgliUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "DetectFirstTimeUser",
+    "RelativePath": "api/DetectFirstTimeUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "detectFirstTimeUser",
+        "Type": "FGLIAttendanceApp.Models.DetectFirstTimeUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GenerateOTP",
+    "RelativePath": "api/GenerateOTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "genarateOTP",
+        "Type": "FGLIAttendanceApp.Models.GenarateOTP",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GeoCheckInAlert",
+    "RelativePath": "api/GeoCheckInAlert/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GeoCheckOutAlert",
+    "RelativePath": "api/GeoCheckOutAlert/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetActiveAndInActiveUsers",
+    "RelativePath": "api/GetActiveAndInActiveUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetApprovalListById",
+    "RelativePath": "api/GetApprovalListById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetAttendanceDetailsFromSF",
+    "RelativePath": "api/GetAttendanceDetailsFromSF",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "getAttendanceDetailsFromSF",
+        "Type": "FGLIAttendanceApp.Models.GetAttendanceDetailsFromSF",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[FGLIAttendanceApp.Models.GetAttendanceDetail, FGLIAttendanceApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetAttendanceHistory",
+    "RelativePath": "api/GetAttendanceHistory/{userId}/{count}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "count",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetAttendanceHistoryById",
+    "RelativePath": "api/GetAttendanceHistoryByFTFilter",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "atnHistoryRequest",
+        "Type": "FGLIAttendanceApp.Models.GetAtnHistoryRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetAttendanceHistoryFromSF",
+    "RelativePath": "api/GetAttendanceHistoryFromSF",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetAttendanceHistoryNew",
+    "RelativePath": "api/GetAttendanceHistoryNew/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetEmployeeDetails",
+    "RelativePath": "api/GetEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "getEmployee",
+        "Type": "FGLIAttendanceApp.Models.GetEmployeeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "HolidayList",
+    "RelativePath": "api/GetHolidayList/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FGLIAttendanceApp.Models.HolidayResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetLeaveBalanceList",
+    "RelativePath": "api/GetLeaveBalanceList/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetLocations",
+    "RelativePath": "api/GetLocations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[FGLIAttendanceApp.Models.FgliLocation, FGLIAttendanceApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetRegularizationList",
+    "RelativePath": "api/GetRegularizationList/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetRemoteConfig",
+    "RelativePath": "api/GetRemoteConfig",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetTempAttendanceByIdForApprover",
+    "RelativePath": "api/GetTempAttendanceByIdForApprover/{id}/{approverId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "approverId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetUploadedPhotoByFaceId",
+    "RelativePath": "api/GetUploadedPhotoByFaceId",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.GetPersonImageRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetUploadedPhotos",
+    "RelativePath": "api/GetUploadedPhotos/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetUser",
+    "RelativePath": "api/GetUser/{mobileNumber}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mobileNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FGLIAttendanceApp.Models.TempFgliUsers",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetUserProfile",
+    "RelativePath": "api/GetUserProfile/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "LogBotErrors",
+    "RelativePath": "api/LogBotErrors",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.FgliBotErroLogs",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "LogoutApp",
+    "RelativePath": "api/LogoutApp",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "LogSFAPIResponse",
+    "RelativePath": "api/LogSFAPIResponse",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "logSFAPIResponse",
+        "Type": "FGLIAttendanceApp.Models.LogSFAPIResponse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "ManageNotificationLogs",
+    "RelativePath": "api/ManageNotificationLogs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "MarkCheckOut",
+    "RelativePath": "api/MarkCheckOut",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "markCheckoutModel",
+        "Type": "FGLIAttendanceApp.Models.MarkCheckoutModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "MarkInInActiveUsers",
+    "RelativePath": "api/MarkInInActiveUsers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "TestCheckIn",
+    "RelativePath": "api/TestCheckIn/{msg}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "msg",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "UpdateExpiryStatus",
+    "RelativePath": "api/UpdateExpiryStatus/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "UpdateWfhUsers",
+    "RelativePath": "api/UpdateWfhUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "UpsertAttendance",
+    "RelativePath": "api/UpsertAttendance",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "markcheckInRequest",
+        "Type": "FGLIAttendanceApp.Models.MarkcheckInRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "ValidateOTP",
+    "RelativePath": "api/ValidateOTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "validateOTP",
+        "Type": "FGLIAttendanceApp.Models.ValidateOTP",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.ValuesController",
+    "Method": "Get",
+    "RelativePath": "api/Values",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.ValuesController",
+    "Method": "Post",
+    "RelativePath": "api/Values",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.ValuesController",
+    "Method": "Get",
+    "RelativePath": "api/Values/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.ValuesController",
+    "Method": "Put",
+    "RelativePath": "api/Values/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "value",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.ValuesController",
+    "Method": "Delete",
+    "RelativePath": "api/Values/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetEmployeeByEmail",
+    "RelativePath": "bot/GetEmployeeByEmail/{email}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "GetFgliLeaveType",
+    "RelativePath": "bot/GetFgliLeaveType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.IntegrationController",
+    "Method": "SFAPICalls",
+    "RelativePath": "bot/SFAPICalls",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.SFAPIBotRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "isAccessingValidData",
+    "RelativePath": "CognitiveService",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "mobileNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Boolean",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "AddFacetoDataset",
+    "RelativePath": "CognitiveService/AddFacetoDataset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.PersonCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "CreateLargePersonGroup",
+    "RelativePath": "CognitiveService/CreateLargePersonGroup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.PersonCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "CreatePerson",
+    "RelativePath": "CognitiveService/CreatePerson",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.PersonCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "CreatePersonFace",
+    "RelativePath": "CognitiveService/CreatePersonFace/{userId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.PersonCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "CreatePersonGroup",
+    "RelativePath": "CognitiveService/CreatePersonGroup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.PersonGroupCreateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "DeletePersonFace",
+    "RelativePath": "CognitiveService/DeletePersonFace/{userId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "deletePersonFace",
+        "Type": "FGLIAttendanceApp.Models.DeletePersonFaceRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.CognitiveServiceController",
+    "Method": "DetectVerifyFace",
+    "RelativePath": "CognitiveService/DetectVerifyFace",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FGLIAttendanceApp.Models.FaceDetectRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "CheckInStatus",
+    "RelativePath": "Integration/CheckInStatus/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "ClearErrorLog",
+    "RelativePath": "Integration/ClearErrorLog",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "GetAttendanceHistory",
+    "RelativePath": "Integration/GetAttendanceHistory/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[FGLIAttendanceApp.Models.TempFgliUpsertAttendance, FGLIAttendanceApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "GetBirthdayDate",
+    "RelativePath": "Integration/GetBirthdayDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[FGLIAttendanceApp.Helpers.FgliUserBirthday, FGLIAttendanceApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "GetUserLastPhoto",
+    "RelativePath": "Integration/GetUserPhoto/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "GetWorkAnniversaryDate",
+    "RelativePath": "Integration/GetWorkAnniversaryDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[FGLIAttendanceApp.Helpers.FgliUserWorkAnniversary, FGLIAttendanceApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "UpsertAttendance",
+    "RelativePath": "Integration/MarkCheckIn",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "upsertAttendance",
+        "Type": "FGLIAttendanceApp.Models.UpsertAttendance",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "MarkCheckOut",
+    "RelativePath": "Integration/MarkCheckOut",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "markCheckoutModel",
+        "Type": "FGLIAttendanceApp.Models.MarkCheckoutModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "ApprovePendingAtn",
+    "RelativePath": "Integration/RetryApproveAttendance",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "RetryUpsertAttendance",
+    "RelativePath": "Integration/RetryUpsertAttendance",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "SyncLatestPhoto",
+    "RelativePath": "Integration/SyncLatestPhoto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "SyncLocations",
+    "RelativePath": "Integration/SyncLocations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "SyncLocationsSftp",
+    "RelativePath": "Integration/SyncLocationsSftp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeesCollection",
+        "Type": "System.String[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "SyncPhoto",
+    "RelativePath": "Integration/SyncPhoto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeesCollection",
+        "Type": "FGLIAttendanceApp.Models.EmployeesCollection",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "UpdateUserProfile",
+    "RelativePath": "Integration/SyncUserProfile",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeesCollection",
+        "Type": "System.String[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "UpdateUsers",
+    "RelativePath": "Integration/SyncUserSftp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeesCollection",
+        "Type": "System.String[]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "SyncUsersManager",
+    "RelativePath": "Integration/SyncUsersManager",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "UpdateExpiryStatus",
+    "RelativePath": "Integration/UpdateExpiryStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FGLIAttendanceApp.Controllers.SFIntegrationController",
+    "Method": "UpsertAttendanceBackup",
+    "RelativePath": "Integration/UpsertAttendanceBackup",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

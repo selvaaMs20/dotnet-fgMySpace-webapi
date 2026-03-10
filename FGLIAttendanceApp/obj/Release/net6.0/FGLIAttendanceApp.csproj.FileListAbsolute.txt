@@ -1,0 +1,827 @@
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\web.config
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Development.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Production.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Stage.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.exe
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.deps.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.runtimeconfig.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Core.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Identity.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Humanizer.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET-Q16-AnyCPU.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET.Core.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.Formatting.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Web.Http.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.WebKey.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Extensions.Azure.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.Azure.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\NuGet.Frameworks.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Renci.SshNet.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\SshNet.Security.Cryptography.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Convention.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Hosting.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Runtime.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.TypedParts.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Drawing.Common.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Memory.Data.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Runtime.Caching.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Permissions.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Windows.Extensions.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\linux-x64\native\Magick.Native-Q16-x64.dll.so
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\osx-x64\native\Magick.Native-Q16-x64.dll.dylib
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Magick.Native-Q16-x64.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Magick.Native-Q16-x86.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.AssemblyReference.cache
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfoInputs.cache
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfo.cs
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\scopedcss\bundle\FGLIAttendanceApp.styles.css
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CopyComplete
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\refint\FGLIAttendanceApp.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.genruntimeconfig.cache
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\obj\Release\net6.0\ref\FGLIAttendanceApp.dll
+C:\Users\Dell\Downloads\FG_API_Dev (2)\FG_API\FGLIAttendanceApp\bin\Release\net6.0\HolidayMaster.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\web.config
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Development.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Production.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Stage.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\HolidayMaster.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.exe
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.deps.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.runtimeconfig.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Core.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Identity.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Humanizer.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET-Q16-AnyCPU.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET.Core.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.Formatting.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Web.Http.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.WebKey.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Extensions.Azure.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.Azure.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\NuGet.Frameworks.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Renci.SshNet.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\SshNet.Security.Cryptography.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Convention.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Hosting.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Runtime.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.TypedParts.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Drawing.Common.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Memory.Data.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Runtime.Caching.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Permissions.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Windows.Extensions.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\linux-x64\native\Magick.Native-Q16-x64.dll.so
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\osx-x64\native\Magick.Native-Q16-x64.dll.dylib
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Magick.Native-Q16-x64.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Magick.Native-Q16-x86.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfo.cs
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\scopedcss\bundle\FGLIAttendanceApp.styles.css
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CopyComplete
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\refint\FGLIAttendanceApp.dll
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.genruntimeconfig.cache
+C:\Users\Dell\Desktop\FG_API\FGLIAttendanceApp\obj\Release\net6.0\ref\FGLIAttendanceApp.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\web.config
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Development.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Production.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Stage.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\HolidayMaster.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.exe
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.deps.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.runtimeconfig.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Core.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Identity.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Humanizer.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET-Q16-AnyCPU.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET.Core.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.Formatting.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Web.Http.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.WebKey.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Extensions.Azure.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.Azure.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\NuGet.Frameworks.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Renci.SshNet.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\SshNet.Security.Cryptography.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Convention.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Hosting.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Runtime.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.TypedParts.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Drawing.Common.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Memory.Data.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Runtime.Caching.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Permissions.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Windows.Extensions.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\linux-x64\native\Magick.Native-Q16-x64.dll.so
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\osx-x64\native\Magick.Native-Q16-x64.dll.dylib
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Magick.Native-Q16-x64.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Magick.Native-Q16-x86.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.AssemblyReference.cache
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfoInputs.cache
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfo.cs
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\scopedcss\bundle\FGLIAttendanceApp.styles.css
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CopyComplete
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\refint\FGLIAttendanceApp.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.genruntimeconfig.cache
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\ref\FGLIAttendanceApp.dll
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.FGLIAttendanceApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.build.FGLIAttendanceApp.props
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.FGLIAttendanceApp.props
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.FGLIAttendanceApp.props
+C:\Users\Dell\MS@ATHEN\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.pack.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Development.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Production.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Stage.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\HolidayMaster.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\web.config
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.exe
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.deps.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.runtimeconfig.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Core.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Identity.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Humanizer.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET-Q16-AnyCPU.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET.Core.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.Formatting.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Web.Http.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.WebKey.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Extensions.Azure.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.Azure.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\NuGet.Frameworks.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Renci.SshNet.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\SshNet.Security.Cryptography.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Convention.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Hosting.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Runtime.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.TypedParts.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Drawing.Common.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Memory.Data.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Runtime.Caching.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Permissions.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Windows.Extensions.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\linux-x64\native\Magick.Native-Q16-x64.dll.so
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\osx-x64\native\Magick.Native-Q16-x64.dll.dylib
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Magick.Native-Q16-x64.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Magick.Native-Q16-x86.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfo.cs
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.FGLIAttendanceApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.build.FGLIAttendanceApp.props
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.FGLIAttendanceApp.props
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.FGLIAttendanceApp.props
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.pack.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\scopedcss\bundle\FGLIAttendanceApp.styles.css
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CopyComplete
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\refint\FGLIAttendanceApp.dll
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.genruntimeconfig.cache
+C:\Users\Dell\OneDrive - Athen Technology Solutions\Desktop\Athen@MS\FG_API\FGLIAttendanceApp\obj\Release\net6.0\ref\FGLIAttendanceApp.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\web.config
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Development.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Production.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\appsettings.Stage.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\HolidayMaster.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.exe
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.deps.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.runtimeconfig.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Core.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Azure.Identity.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\EPPlus.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\EPPlus.Interfaces.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\EPPlus.System.Drawing.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Humanizer.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET-Q16-AnyCPU.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Magick.NET.Core.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.Formatting.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Web.Http.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Azure.KeyVault.WebKey.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Extensions.Azure.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Rest.ClientRuntime.Azure.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\NuGet.Frameworks.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\Renci.SshNet.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\SshNet.Security.Cryptography.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.AttributedModel.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Convention.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Hosting.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.Runtime.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Composition.TypedParts.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Drawing.Common.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Memory.Data.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Runtime.Caching.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Security.Permissions.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Windows.Extensions.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\System.Xml.XPath.XmlDocument.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\linux-x64\native\Magick.Native-Q16-x64.dll.so
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\osx-x64\native\Magick.Native-Q16-x64.dll.dylib
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Magick.Native-Q16-x64.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Magick.Native-Q16-x86.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.AlwaysEncrypted.AzureKeyVaultProvider.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Net.Http.WinHttpHandler.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\bin\Release\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.AssemblyReference.cache
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.AssemblyInfo.cs
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.sourcelink.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.build.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.development.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.FGLIAttendanceApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.build.FGLIAttendanceApp.props
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.buildMultiTargeting.FGLIAttendanceApp.props
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets\msbuild.buildTransitive.FGLIAttendanceApp.props
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\staticwebassets.pack.json
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\scopedcss\bundle\FGLIAttendanceApp.styles.css
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAtte.3FC5414E.Up2Date
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\refint\FGLIAttendanceApp.dll
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.pdb
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\FGLIAttendanceApp.genruntimeconfig.cache
+C:\Users\Hp\Desktop\AthenTech\FG\Code\API\FG_API\FGLIAttendanceApp\obj\Release\net6.0\ref\FGLIAttendanceApp.dll

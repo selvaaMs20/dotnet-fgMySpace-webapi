@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="SSAPP01" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^E:\\TFS_Dhivya\\EY\.FGLI\\AttendanceApp\\API\\DEV\\FGLIAttendanceApp\\FGLIAttendanceApp\\obj\\Debug\\netcoreapp3\.1\\PubTmp\\Out\\$" />
+  </parameter>
+</parameters>
